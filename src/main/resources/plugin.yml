@@ -1,5 +1,5 @@
 name: ArenaGuard
-version: 1.2.0
+version: ${version}
 main: arenaguard.ArenaGuard
 api-version: '1.21'
 depend: [WorldEdit]

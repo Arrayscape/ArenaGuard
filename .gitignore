@@ -1,0 +1,15 @@
+# Build output
+.gradle/
+build/
+bin/
+*.class
+
+# Package files, except the Gradle wrapper, which ./gradlew needs
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
