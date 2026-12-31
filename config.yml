@@ -1,0 +1,34 @@
+# Arenas that players can't break, build in, burn or blow up.
+# Ops in creative mode can still edit them. Restart the server after changing this file.
+# min/max are opposite corners [x, y, z] of each arena's box.
+# schematic/paste: what /resetarena re-pastes (a file in plugins/WorldEdit/schematics) and where,
+# matching where the arena was originally pasted. fill-ground patches grass under the arena's base.
+arenas:
+  frost:
+    world: world
+    min: [-36, -64, -36]
+    max: [38, 320, 38]
+    schematic: frost_spleef.schem
+    paste: [1, -54, 1]
+    fill-ground: false
+  frostbite:
+    world: world
+    min: [-138, -64, -38]
+    max: [-62, 320, 38]
+    schematic: winter_spleef.schem
+    paste: [-100, -60, 0]
+    fill-ground: true
+  fortress:
+    world: world
+    min: [-219, -64, -29]
+    max: [-161, 320, 29]
+    schematic: winter_tntrun.schem
+    paste: [-190, -60, 0]
+    fill-ground: true
+  glacier:
+    world: world
+    min: [-310, -64, -30]
+    max: [-250, 320, 30]
+    schematic: glacier_tntrun.schem
+    paste: [-280, -60, 0]
+    fill-ground: true

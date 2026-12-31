@@ -1,0 +1,18 @@
+name: ArenaGuard
+version: 1.2.0
+main: arenaguard.ArenaGuard
+api-version: '1.21'
+depend: [WorldEdit]
+description: Stops players, fire and explosions from damaging the minigame arenas, and can rebuild them.
+commands:
+  resetarena:
+    description: Rebuild an arena from its schematic
+    usage: /resetarena <arena|all> [force]
+    permission: arenaguard.reset
+permissions:
+  arenaguard.bypass:
+    description: Edit protected arenas while in creative mode
+    default: op
+  arenaguard.reset:
+    description: Use /resetarena
+    default: op
